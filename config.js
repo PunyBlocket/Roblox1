@@ -51,7 +51,7 @@ window.SITE_CONFIG = {
      O site tenta tocar assim que abrir. Se o navegador bloquear, a música
      começa silenciada e o botão no canto inferior esquerdo libera o som. */
   music: {
-    enabled: false,
+    enabled: true,
     file: "assets/musica.mp3",
     volume: 0.3,     // de 0 (mudo) a 1 (máximo)
     loop: true
